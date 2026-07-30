@@ -1,0 +1,4 @@
+interface:
+  display_name: "Oracle AP API Integration"
+  short_description: "Build source-compatible Oracle REST integrations"
+  default_prompt: "Use $oracle-ap-api-integration to implement an Oracle REST API integration that preserves the supplied AP_ architecture."
